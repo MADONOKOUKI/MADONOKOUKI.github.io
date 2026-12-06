@@ -276,6 +276,16 @@ Rather than focusing exclusively on solving existing problems, we might also pla
 
 I suspect that these possibilities will receive increasing attention in the future.
 
+As generative AI makes it easier to explore possible solutions, I feel that discussions between researchers may become even more important. Rather than concentrating primarily on whether a particular method can be implemented or how its performance can be improved, we may need to devote more time to discussing whether the underlying problem is worth solving in the first place. Why does the problem matter? What assumptions are we making? What would change if it were solved? These are questions for which technical feasibility alone is not a sufficient answer.
+
+Personally, I think that developing this perspective requires looking beyond one's own research activities. I find it useful to pay attention to broader societal and technological trends, where capital and research funding are being allocated, and what kinds of research and development companies are pursuing. In particular, I am interested in what these investments suggest about the future that companies are preparing for, rather than simply which technologies happen to be popular today.
+
+Of course, the direction of investment is only one source of information. Scientific significance cannot be reduced to commercial demand or the amount of money being invested in a field. Fundamental research, public-interest research, and investigations whose applications may not be apparent for many years remain important. Even a lack of current investment may point to an overlooked problem rather than a lack of value.
+
+One question I find particularly interesting is whether a research project initiated today could make a meaningful contribution to a particular field several years from now. Identifying such a problem requires considering not only the current state of research, but also how scientific knowledge, technological capabilities, and societal needs might evolve over the course of the project. Predicting these changes is extremely difficult, and the importance of a research question is not always apparent in advance.
+
+Nevertheless, I feel that generative AI may increase the chances of turning ambitious research ideas into meaningful contributions. By helping researchers explore unfamiliar disciplines, consider alternative approaches, build prototypes, and conduct experiments, it may make projects that previously seemed impractical more feasible. This does not mean that AI can reliably predict future research impact or determine which problems society should value. Rather, it may give researchers more opportunities to test their ideas and pursue challenging questions, while thoughtful discussions with other researchers remain essential.
+
 ## Closing Thoughts
 
 Generative AI appears to be changing not only how research is conducted, but also the role of academic papers, the accessibility of specialized knowledge, and the capabilities expected of researchers.
