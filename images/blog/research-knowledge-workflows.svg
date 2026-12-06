@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="410" viewBox="0 0 640 410" role="img" aria-labelledby="title desc">
+<title id="title">Two ways to access research knowledge</title><desc id="desc">A traditional workflow moves from a research question to papers and expertise to implementation and verification. An AI-assisted workflow adds an AI intermediary that retrieves knowledge and proposes implementations, but still requires verification.</desc>
+<rect width="640" height="410" rx="12" fill="#f8fafc"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#17324b">
+<text x="28" y="37" font-size="23" font-weight="700">Accessing research knowledge</text>
+<text x="28" y="66" font-size="17" fill="#536577">Two illustrative workflows</text>
+<text x="28" y="109" font-size="19" font-weight="700">Direct consultation</text>
+<g stroke="#91a7b8" stroke-width="1.4" fill="#ffffff"><rect x="28" y="124" width="170" height="77" rx="10"/><rect x="235" y="124" width="170" height="77" rx="10"/><rect x="442" y="124" width="170" height="77" rx="10"/></g>
+<g text-anchor="middle" font-size="19" font-weight="600"><text x="113" y="156">Research</text><text x="113" y="180">question</text><text x="320" y="156">Papers &amp;</text><text x="320" y="180">specialists</text><text x="527" y="156">Implement &amp;</text><text x="527" y="180">verify</text></g>
+<g fill="none" stroke="#607d91" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M204 162h24m-7-7 7 7-7 7"/><path d="M411 162h24m-7-7 7 7-7 7"/></g>
+<text x="28" y="250" font-size="19" font-weight="700">AI-assisted consultation</text>
+<g stroke="#91a7b8" stroke-width="1.4" fill="#ffffff"><rect x="28" y="265" width="170" height="77" rx="10"/><rect x="442" y="265" width="170" height="77" rx="10"/></g>
+<rect x="235" y="265" width="170" height="77" rx="10" fill="#e0f2f1" stroke="#16867e" stroke-width="1.8"/>
+<g text-anchor="middle" font-size="19" font-weight="600"><text x="113" y="297">Research</text><text x="113" y="321">question</text><text x="320" y="297">AI retrieves</text><text x="320" y="321">&amp; proposes</text><text x="527" y="297">Implement &amp;</text><text x="527" y="321">verify</text></g>
+<g fill="none" stroke="#607d91" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M204 303h24m-7-7 7 7-7 7"/><path d="M411 303h24m-7-7 7 7-7 7"/></g>
+<text x="320" y="377" text-anchor="middle" font-size="17" fill="#536577">Verification and expert input remain important.</text>
+</g></svg>
